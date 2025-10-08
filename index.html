@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Planet Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('backgroup.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header {
+      background: rgba(230, 57, 70, 0.95);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      backdrop-filter: blur(5px);
+    }
+
+    .tagline {
+      text-align: center;
+      font-size: 18px;
+      color: #f1f1f1;
+      margin-top: -15px;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .container {
+      max-width: 1250px;
+      margin: auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      padding: 20px;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      font-size: 22px;
+      color: #e63946;
+      border-bottom: 2px solid #e63946;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .card ul li {
+      margin: 10px 0;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      background: #f8f9fa;
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+.sticker {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 50px;
+  height: 50px;
+  background-image: url('https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif'); /* your animated GIF */
+  background-size: cover;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(230, 57, 70, 0.9);
+      color: white;
+      font-size: 18px;
+      margin-top: 30px;
+      backdrop-filter: blur(5px);
+    }
+
+    footer span {
+      font-weight: bold;
+      color: #ffeb3b;
+    }
+
+    .contact {
+      font-size: 16px;
+      margin-top: 8px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>🍔 FOOD PLANET MENU</header>
+<div class="tagline">Eat Good, Feel Good...</div>
+
+<div class="container">
+
+  <!-- Beverage -->
+  <div class="card">
+    <h3>Beverage</h3>
+    <ul>
+      <li>Mineral Water <span>₹20</span></li>
+      <li>Cold Drink <span>₹40</span></li>
+    </ul>
+  </div>
+
+  <!-- Burger -->
+  <div class="card">
+    <h3>Burger</h3>
+    <ul>
+      <li>Regular Tikki Burger <span>₹40</span></li>
+      <li>Cream Burger <span>₹50</span></li>
+      <li>Double Tikki Burger <span>₹50</span></li>
+      <li>Noodles Tikki Burger <span>₹40</span></li>
+      <li>Cheese Burger <span>₹60</span></li>
+      <li>Tikki Corner Burger <span>₹60</span></li>
+      <li>Jumbo Burger <span>₹70</span></li>
+      <li>Crispy Paneer Burger <span>₹80</span></li>
+      <li>Spl. Food Planet Burger <span>₹120</span></li>
+      <li>Simple Noodle Burger <span>₹30</span></li>
+      <li>Salad Burger <span>₹40</span></li>
+      <li>Salad Corn Burger <span>₹50</span></li>
+    </ul>
+  </div>
+
+  <!-- Noodles -->
+  <div class="card">
+    <h3>Noodles</h3>
+    <ul>
+      <li>Simple Noodles <span>₹80</span></li>
+      <li>Noodles Manchurian <span>₹100</span></li>
+      <li>Cheese Noodles <span>₹120</span></li>
+      <li>Chilly Garlic Noodles <span>₹130</span></li>
+      <li>Hakka Noodles <span>₹150</span></li>
+      <li>Spl. Noodles <span>₹170</span></li>
+    </ul>
+  </div>
+
+  <!-- Manchurian -->
+  <div class="card">
+    <h3>Manchurian</h3>
+    <ul>
+      <li>Dry Manchurian <span>₹130</span></li>
+      <li>Gravy Manchurian <span>₹140</span></li>
+      <li>Cream Manchurian <span>₹150</span></li>
+      <li>Cheese Manchurian <span>₹170</span></li>
+    </ul>
+  </div>
+
+  <!-- Chilly -->
+  <div class="card">
+    <h3>Chilly</h3>
+    <ul>
+      <li>Cheese Chilly <span>₹200</span></li>
+      <li>Potato Chilly <span>₹130</span></li>
+      <li>Mushroom Chilly <span>₹150</span></li>
+    </ul>
+  </div>
+
+  <!-- Chaap -->
+  <div class="card">
+    <h3>Chaap</h3>
+    <ul>
+      <li>Fry Soya Chaap <span>₹100</span></li>
+      <li>Crispy Soya Chaap <span>₹120</span></li>
+      <li>Malai Soya Chaap <span>₹140</span></li>
+    </ul>
+  </div>
+
+  <!-- Wrap -->
+  <div class="card">
+     
+    <h3>Wrap</h3>
+    <ul>
+      <li>Veg. Wrap <span>₹90</span></li>
+      <li>Paneer Wrap <span>₹110</span></li>
+      <li>Crispy Paneer Wrap <span>₹120</span></li>
+    </ul>
+  </div>
+  <div class="sticker"></div>
+
+  <!-- Roll -->
+  <div class="card">
+    <h3>Roll</h3>
+    <ul>
+      <li>Spring Roll <span>₹80</span></li>
+      <li>Cheese Chilly Roll <span>₹100</span></li>
+      <li>Cheese Corn Roll <span>₹140</span></li>
+    </ul>
+  </div>
+
+  <!-- Sandwich -->
+  <div class="card">
+    <h3>Sandwich</h3>
+    <ul>
+      <li>Veg. Sandwich <span>₹100</span></li>
+      <li>Cheese Corn Sandwich <span>₹120</span></li>
+      <li>Paneer Sandwich <span>₹130</span></li>
+      <li>Cold Sandwich <span>₹60</span></li>
+    </ul>
+  </div>
+
+  <!-- French Fries -->
+  <div class="card">
+    <h3>French Fries</h3>
+    <ul>
+      <li>Simple Fries <span>₹80</span></li>
+      <li>Masala Fries <span>₹100</span></li>
+      <li>Cream Fries <span>₹100</span></li>
+      <li>Cheese Fries <span>₹140</span></li>
+      <li>Cheese Finger <span>₹160</span></li>
+    </ul>
+  </div>
+
+  <!-- Pizza -->
+  <div class="card">
+    <h3>Pizza</h3>
+    <ul>
+      <li>Simple Veg. Pizza <span>₹120</span></li>
+      <li>Onion Pizza <span>₹130</span></li>
+      <li>Tomato Pizza <span>₹130</span></li>
+      <li>Corn Pizza <span>₹140</span></li>
+      <li>Manchurian Pizza <span>₹150</span></li>
+      <li>Mushroom Pizza <span>₹160</span></li>
+      <li>Paneer Pizza <span>₹170</span></li>
+      <li>Cheese Chilly Pizza <span>₹180</span></li>
+      <li>Spl. Food Planet Pizza <span>₹220</span></li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  📞 Place Your Order: <span>99148-79089</span>
+  <div class="contact">
+    💬 WhatsApp | 📸 Instagram: @food_planet_pullwale
+  </div>
+</footer>
+
+</body>
+</html>
